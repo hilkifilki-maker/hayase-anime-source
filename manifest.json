@@ -1,0 +1,10 @@
+{
+  "name": "Generic Anime Source",
+  "id": "generic-anime-source",
+  "version": "1.0.0",
+  "type": "source",
+  "language": "en",
+  "author": "YourGitHubName",
+  "description": "Generic Hayase anime source",
+  "website": "https://example.com"
+}
